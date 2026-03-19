@@ -1,3 +1,3 @@
 <!DOCOTYPE html>
-<meta name="color" content="dark"/>
+<meta name="color" content="light"/>
 
